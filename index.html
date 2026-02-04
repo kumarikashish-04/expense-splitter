@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expense Splitter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h2>💸 Expense Splitter</h2>
+    <p>Split bills easily with roommates</p>
+
+    <input type="number" id="bill" placeholder="Total Bill Amount ₹">
+    <input type="number" id="people" placeholder="Number of People">
+    <input type="number" id="tip" placeholder="Tip % (optional)">
+
+    <button onclick="calculate()">Split Expense</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
